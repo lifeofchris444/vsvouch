@@ -1,7 +1,6 @@
 "use client"
 
 import { useState } from "react"
-import Image from "next/image"
 
 const AFFILIATE_LINK = "https://linkthem.net/?offer_id=2412&aff_id=26188"
 
@@ -32,14 +31,14 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox in time for Black Friday.",
+    d: "Delivered straight to your inbox in time for Christmas.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Black Friday Bras & Lingerie",
+    t: "Holiday Bras & Lingerie",
     d: "Best-selling bras, panties, and lingerie sets at their lowest prices.",
     icon: "M12 4l1.8 4.2L18 10l-4.2 1.8L12 16l-1.8-4.2L6 10l4.2-1.8z M18 16v4 M16 18h4",
   },
@@ -279,8 +278,8 @@ export default function VictoriasSecretRewardLander() {
               {"The Victoria's Secret Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on Black Friday bras, cozy pajamas, and
-              Christmas fragrance gift sets this holiday season.
+              Discover how shoppers are unlocking hidden discount codes on holiday bras, cozy pajamas, and
+              Christmas fragrance gift sets this Christmas.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -292,13 +291,12 @@ export default function VictoriasSecretRewardLander() {
                       className="block w-9 h-9 rounded-full border-2 border-white/60 overflow-hidden shrink-0"
                       style={{ backgroundColor: "#3E3E46" }}
                     >
-                      <Image
+                      <img
                         src={a.src}
                         alt={a.alt}
                         width={160}
                         height={160}
-                        priority
-                        className="w-full h-full object-cover"
+                        className="w-full h-full object-cover text-transparent"
                       />
                     </span>
                   ))}
@@ -477,10 +475,10 @@ export default function VictoriasSecretRewardLander() {
               Applications Open
             </span>
             <h2 className="mt-6 font-black tracking-tight text-4xl md:text-6xl leading-[1.05] text-balance">
-              Ready to Start Saving This Holiday Season?
+              Ready to Start Saving This Christmas?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              Join thousands of shoppers who have already claimed their discount code before Black Friday. Your holiday
+              Join thousands of shoppers who have already claimed their discount code before Christmas. Your holiday
               savings are just a few clicks away.
             </p>
           </div>
