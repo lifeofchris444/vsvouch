@@ -38,7 +38,7 @@ const STEPS = [
 
 const CATEGORIES = [
   {
-    t: "Holiday Bras & Lingerie",
+    t: "Bras & Lingerie",
     d: "Best-selling bras, panties, and lingerie sets at their lowest prices.",
     icon: "M12 4l1.8 4.2L18 10l-4.2 1.8L12 16l-1.8-4.2L6 10l4.2-1.8z M18 16v4 M16 18h4",
   },
@@ -48,7 +48,7 @@ const CATEGORIES = [
     icon: "M9 4L4 7l2 3 2-1v11h8V9l2 1 2-3-5-3a3 3 0 01-6 0z",
   },
   {
-    t: "Christmas Fragrance Gift Sets",
+    t: "Fragrance Gift Sets",
     d: "Signature perfumes, mists, and beauty gift sets for everyone on your list.",
     icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
   },
@@ -278,8 +278,8 @@ export default function VictoriasSecretRewardLander() {
               {"The Victoria's Secret Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on holiday bras, cozy pajamas, and
-              Christmas fragrance gift sets this Christmas.
+              Discover how shoppers are unlocking hidden discount codes on bras, cozy pajamas, and
+              fragrance gift sets this Christmas.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>

@@ -13,7 +13,7 @@ const SITE_URL = "https://www.victoriassecretdiscounts.com"
 const SITE_NAME = "Victoria's Secret Discounts"
 const TITLE = "The Victoria's Secret Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on holiday bras, cozy pajamas, and Christmas fragrance gift sets this Christmas. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden discount codes on bras, cozy pajamas, and fragrance gift sets this Christmas. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     "Victoria's Secret holiday sale",
     "Victoria's Secret pajama deals",
     "Victoria's Secret fragrance gift sets",
-    "holiday bra deals",
+    "Victoria's Secret bra deals",
     "stocking stuffers and minis",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
